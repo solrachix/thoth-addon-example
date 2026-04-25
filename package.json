@@ -1,6 +1,7 @@
 {
   "name": "thoth-addon-example",
   "version": "0.1.0",
+  "description": "Standalone public addon example for the Thoth ecosystem.",
   "private": true,
   "type": "module",
   "scripts": {
