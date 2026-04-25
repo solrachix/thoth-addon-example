@@ -1,0 +1,10 @@
+<svg width="320" height="480" viewBox="0 0 320 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="320" height="480" rx="28" fill="#10162E"/>
+  <rect x="28" y="28" width="264" height="264" rx="24" fill="#5C63FF"/>
+  <path d="M72 86H248V204H72V86Z" fill="#E8EBFF"/>
+  <path d="M92 116H228V130H92V116Z" fill="#5C63FF"/>
+  <path d="M92 148H212V162H92V148Z" fill="#5C63FF"/>
+  <path d="M92 180H188V194H92V180Z" fill="#5C63FF"/>
+  <text x="28" y="352" fill="#F5F7FF" font-size="24" font-family="Arial, Helvetica, sans-serif">Thoth Example Books</text>
+  <text x="28" y="388" fill="#B4BADA" font-size="16" font-family="Arial, Helvetica, sans-serif">A public mock addon catalog</text>
+</svg>
